@@ -798,29 +798,29 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 369349,
+        "downloads": 369421,
         "genre": "Photo & Video",
         "releaseDate": "2022-01-23T08:00:00Z",
         "version": "6.2.0",
         "currentVersionReleaseDate": "2026-11-28T17:18:04Z",
         "countries": {
-            "JP": 319696,
-            "US": 19045,
-            "GB": 3462,
-            "KR": 3116,
-            "CA": 2386,
-            "CN": 2014,
-            "AU": 1888,
-            "IN": 1544,
+            "JP": 319734,
+            "US": 19058,
+            "GB": 3463,
+            "KR": 3120,
+            "CA": 2389,
+            "CN": 2015,
+            "AU": 1889,
+            "IN": 1546,
             "BR": 1352,
-            "PH": 1335,
+            "PH": 1337,
             "MX": 1011,
-            "RU": 941,
-            "SA": 930,
+            "RU": 942,
+            "SA": 931,
             "DE": 923,
             "ID": 674,
             "TW": 606,
-            "KZ": 412,
+            "KZ": 413,
             "TR": 369,
             "MY": 365,
             "AE": 357,
@@ -843,7 +843,7 @@
             "IT": 128,
             "MN": 124,
             "BY": 110,
-            "PL": 103,
+            "PL": 104,
             "GE": 101,
             "NO": 99,
             "NP": 98,
@@ -859,9 +859,9 @@
             "EC": 66,
             "QA": 66,
             "VE": 62,
-            "RO": 60,
+            "RO": 61,
             "KH": 59,
-            "SE": 58,
+            "SE": 59,
             "AT": 57,
             "IQ": 52,
             "DO": 52,
@@ -869,7 +869,7 @@
             "RS": 49,
             "PT": 48,
             "CR": 48,
-            "NL": 46,
+            "NL": 47,
             "LK": 44,
             "JO": 44,
             "UY": 42,
@@ -1057,13 +1057,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 67352,
+        "downloads": 67364,
         "genre": "Graphics & Design",
         "releaseDate": "2020-08-21T07:00:00Z",
         "version": "2.1.0",
         "currentVersionReleaseDate": "2026-10-31T18:30:14Z",
         "countries": {
-            "JP": 66619,
+            "JP": 66631,
             "US": 209,
             "CN": 121,
             "KR": 49,
@@ -1535,13 +1535,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 16351,
+        "downloads": 16352,
         "genre": "Lifestyle",
         "releaseDate": "2020-08-17T07:00:00Z",
         "version": "4.0.2",
         "currentVersionReleaseDate": "2026-10-04T19:05:51Z",
         "countries": {
-            "JP": 15786,
+            "JP": 15787,
             "CN": 110,
             "KR": 98,
             "US": 88,
@@ -1720,13 +1720,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 9473,
+        "downloads": 9475,
         "genre": "Graphics & Design",
         "releaseDate": "2021-03-13T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-03-13T23:40:00Z",
         "countries": {
-            "JP": 9032,
+            "JP": 9034,
             "US": 68,
             "CN": 51,
             "GB": 38,
@@ -1798,13 +1798,13 @@
         ],
         "rating": 4.19231,
         "ratingCount": 26,
-        "downloads": 7452,
+        "downloads": 7454,
         "genre": "Productivity",
         "releaseDate": "2021-05-02T07:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2026-09-17T14:43:59Z",
         "countries": {
-            "JP": 7322,
+            "JP": 7324,
             "US": 51,
             "CN": 16,
             "CA": 9,
@@ -1893,13 +1893,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 7392,
+        "downloads": 7394,
         "genre": "Utilities",
         "releaseDate": "2020-09-28T07:00:00Z",
         "version": "1.4.2",
         "currentVersionReleaseDate": "2021-05-12T16:46:24Z",
         "countries": {
-            "JP": 6534,
+            "JP": 6536,
             "US": 344,
             "CN": 88,
             "TW": 66,
@@ -1984,13 +1984,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 6017,
+        "downloads": 6019,
         "genre": "Graphics & Design",
         "releaseDate": "2021-01-12T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-01-12T18:08:44Z",
         "countries": {
-            "JP": 5896,
+            "JP": 5898,
             "US": 32,
             "CN": 28,
             "MN": 7,
@@ -2062,13 +2062,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 5497,
+        "downloads": 5500,
         "genre": "Graphics & Design",
         "releaseDate": "2022-02-17T08:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2022-06-29T17:15:12Z",
         "countries": {
-            "JP": 5024,
+            "JP": 5027,
             "US": 96,
             "CN": 83,
             "TW": 58,
@@ -2119,7 +2119,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/54/43/f3544342-a119-f951-4f9d-fb496ece7700/AppIcon1-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
         "rating": 4.21211,
         "ratingCount": 33,
-        "downloads": 5390,
+        "downloads": 5396,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/35/62/5c356208-8a54-a966-5e3d-e470d30dc3bf/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/54/e0/4354e002-ac01-d29d-e767-56ee81439e5d/iPhone2.png/320x480bb.jpg",
@@ -2144,7 +2144,7 @@
             }
         ],
         "countries": {
-            "JP": 5193,
+            "JP": 5199,
             "US": 43,
             "DE": 24,
             "CN": 10,
@@ -2204,17 +2204,17 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 3464,
+        "downloads": 3468,
         "genre": "Graphics & Design",
         "releaseDate": "2022-09-17T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2022-09-17T22:31:28Z",
         "countries": {
-            "US": 1027,
+            "US": 1028,
             "KZ": 828,
             "JP": 303,
             "UZ": 134,
-            "TH": 118,
+            "TH": 119,
             "KR": 94,
             "KG": 87,
             "BR": 80,
@@ -2228,14 +2228,14 @@
             "HK": 33,
             "MX": 28,
             "CN": 27,
-            "CI": 25,
+            "CI": 26,
             "SA": 24,
             "CD": 17,
             "SG": 16,
             "RU": 14,
             "PH": 13,
+            "BJ": 13,
             "IN": 12,
-            "BJ": 12,
             "IL": 11,
             "EG": 11,
             "AU": 10,
@@ -2486,13 +2486,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 3103,
+        "downloads": 3108,
         "genre": "Productivity",
         "releaseDate": "2024-04-14T07:00:00Z",
         "version": "1.2.2",
         "currentVersionReleaseDate": "2026-10-31T18:05:22Z",
         "countries": {
-            "JP": 2941,
+            "JP": 2946,
             "US": 58,
             "CN": 32,
             "KR": 17,
@@ -2524,9 +2524,9 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/82/95/2c82956e-0806-03a5-d976-5bb23a16d2eb/iPhone3.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/0d/e1020dfc-41c6-2320-62a9-bace1c9e824b/iPhone4.png/320x480bb.jpg"
         ],
-        "rating": 4.51111,
-        "ratingCount": 45,
-        "downloads": 2892,
+        "rating": 4.52174,
+        "ratingCount": 46,
+        "downloads": 2934,
         "genre": "Photo & Video",
         "releaseDate": "2025-11-11T08:00:00Z",
         "version": "1.2.3",
@@ -2624,7 +2624,7 @@
             }
         ],
         "countries": {
-            "JP": 2850,
+            "JP": 2892,
             "CN": 13,
             "US": 11,
             "GH": 3,
@@ -2657,7 +2657,7 @@
         ],
         "rating": 3.71429,
         "ratingCount": 7,
-        "downloads": 2557,
+        "downloads": 2559,
         "genre": "Productivity",
         "releaseDate": "2020-10-08T07:00:00Z",
         "version": "1.0.0",
@@ -2674,7 +2674,7 @@
             }
         ],
         "countries": {
-            "JP": 2234,
+            "JP": 2236,
             "US": 103,
             "CN": 25,
             "TW": 22,
@@ -2819,7 +2819,7 @@
         ],
         "rating": 2.66667,
         "ratingCount": 3,
-        "downloads": 2258,
+        "downloads": 2259,
         "genre": "Utilities",
         "releaseDate": "2022-04-28T07:00:00Z",
         "version": "1.0.0",
@@ -2836,7 +2836,7 @@
             }
         ],
         "countries": {
-            "JP": 2015,
+            "JP": 2016,
             "CN": 106,
             "US": 27,
             "GB": 16,
@@ -2890,7 +2890,7 @@
         ],
         "rating": 3.5,
         "ratingCount": 6,
-        "downloads": 1684,
+        "downloads": 1685,
         "genre": "Photo & Video",
         "releaseDate": "2020-10-13T07:00:00Z",
         "version": "1.0.0",
@@ -2907,7 +2907,7 @@
             }
         ],
         "countries": {
-            "JP": 1394,
+            "JP": 1395,
             "US": 94,
             "CN": 34,
             "TW": 24,
@@ -2952,6 +2952,104 @@
             "HN": 1,
             "MN": 1,
             "MA": 1
+        }
+    },
+    {
+        "name": "やること -今日-",
+        "description": "今日やることのみ管理するアプリです。\n\n次の日になると追加したタスクは消えてしまいます。\nなのでその日中にやりましょう。",
+        "features": [],
+        "appStoreLink": "https://apps.apple.com/jp/app/%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8-%E4%BB%8A%E6%97%A5/id1575516351",
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/ec/6e/bcec6e62-2de8-e905-024b-da97978f3400/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "images": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/b2/c1/8b/b2c18b0a-d9ab-8170-66ba-52a662d8e616/c349e6e5-0682-47a6-a381-8dc4c0fbedbe_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.23.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/6c/d3/25/6cd325a4-ba67-184a-6a07-ec353d7418d3/9b7a29a1-fdcc-4da8-9422-594ce15a9bf0_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.26.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/46/b9/46/46b94653-7da9-0503-2e87-caaea8f62937/e372811e-4c71-4fba-b100-aa90771a2e68_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.28.png/392x696bb.png"
+        ],
+        "rating": 3.85714,
+        "ratingCount": 7,
+        "reviews": [
+            {
+                "id": "0000005d-e878-bf03-689a-1d9c00000000",
+                "title": "もう少し",
+                "content": "今日出来なかったことが、翌日に消えてしまってるのが残念\nシンプルで好きです",
+                "rating": 4,
+                "author": "yonayoshi",
+                "date": "2026-10-07T15:36:44-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "0000005d-e878-bf03-6770-e27e00000000",
+                "title": "前日のtodoが見返せない",
+                "content": "日付が変わるとtodoリストが全て消えます\n消化・未完に関わらず消えるので、前日のタスクを確認することも不可能\nまた、タスクを確認するのにいちいちアプリ立ち上げと画面タップの2アクションが必要なのも地味に不便\n星1が妥当かなと思います",
+                "rating": 1,
+                "author": "tafufutatafu",
+                "date": "2026-10-02T14:30:54-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "0000005d-e878-bf02-cd62-333000000000",
+                "title": "無駄がないのに地味ではなくスタイリッシュ",
+                "content": "めちゃくちゃ使いやすいです。\nどのアプリよりシンプルで、綺麗で気に入りました。ダークモードにするとタスク追加する際のテキストが真っ白になる不具合があります。直していただけるとありがたいです。",
+                "rating": 5,
+                "author": "ntm1103",
+                "date": "2024-12-07T04:03:19-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "0000005d-e878-bf02-36a3-db8900000000",
+                "title": "シンプルでいいアプリ",
+                "content": "シンプルで、アニメーションがすごく凝っていて面白いです。ただ、タスクが追加されないままリストの画面に行ってしまったりするなど、細かいバグが多いような気がします。改善よろしくお願いします。",
+                "rating": 4,
+                "author": "アプリが好きな人-1234",
+                "date": "2023-01-14T06:56:39-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "0000005d-e878-bf02-1d5d-191d00000000",
+                "title": "良い",
+                "content": "できなかったらできなかったで今日やることだけこなせてとても使いやすい\nたまに　… と書いたものが表示されなくなるので直してほしいです",
+                "rating": 5,
+                "author": "am0907",
+                "date": "2022-09-13T19:43:46-07:00",
+                "territory": "JP"
+            }
+        ],
+        "downloads": 1607,
+        "genre": "Lifestyle",
+        "releaseDate": "2021-07-07T07:00:00Z",
+        "version": "1.1.0",
+        "currentVersionReleaseDate": "2026-09-24T05:50:58Z",
+        "countries": {
+            "JP": 1458,
+            "US": 41,
+            "CN": 17,
+            "KR": 13,
+            "CA": 13,
+            "TW": 10,
+            "GB": 5,
+            "ID": 5,
+            "HK": 5,
+            "TH": 4,
+            "SG": 3,
+            "AU": 3,
+            "IT": 3,
+            "DE": 3,
+            "IN": 3,
+            "ES": 3,
+            "SA": 2,
+            "VN": 2,
+            "TR": 2,
+            "RU": 2,
+            "SR": 1,
+            "KE": 1,
+            "BR": 1,
+            "MY": 1,
+            "AT": 1,
+            "PL": 1,
+            "DK": 1,
+            "LU": 1,
+            "RO": 1,
+            "VG": 1
         }
     },
     {
@@ -3024,104 +3122,6 @@
             "BY": 1,
             "NZ": 1,
             "SA": 1
-        }
-    },
-    {
-        "name": "やること -今日-",
-        "description": "今日やることのみ管理するアプリです。\n\n次の日になると追加したタスクは消えてしまいます。\nなのでその日中にやりましょう。",
-        "features": [],
-        "appStoreLink": "https://apps.apple.com/jp/app/%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8-%E4%BB%8A%E6%97%A5/id1575516351",
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/ec/6e/bcec6e62-2de8-e905-024b-da97978f3400/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "images": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/b2/c1/8b/b2c18b0a-d9ab-8170-66ba-52a662d8e616/c349e6e5-0682-47a6-a381-8dc4c0fbedbe_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.23.png/392x696bb.png",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/6c/d3/25/6cd325a4-ba67-184a-6a07-ec353d7418d3/9b7a29a1-fdcc-4da8-9422-594ce15a9bf0_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.26.png/392x696bb.png",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/46/b9/46/46b94653-7da9-0503-2e87-caaea8f62937/e372811e-4c71-4fba-b100-aa90771a2e68_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2021-07-08_at_00.42.28.png/392x696bb.png"
-        ],
-        "rating": 3.85714,
-        "ratingCount": 7,
-        "reviews": [
-            {
-                "id": "14639832476",
-                "title": "もう少し",
-                "content": "今日出来なかったことが、翌日に消えてしまってるのが残念\nシンプルで好きです",
-                "rating": 4,
-                "author": "yonayoshi",
-                "date": "2026-10-07T15:36:44-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "14620353150",
-                "title": "前日のtodoが見返せない",
-                "content": "日付が変わるとtodoリストが全て消えます\n消化・未完に関わらず消えるので、前日のタスクを確認することも不可能\nまた、タスクを確認するのにいちいちアプリ立ち上げと画面タップの2アクションが必要なのも地味に不便\n星1が妥当かなと思います",
-                "rating": 1,
-                "author": "tafufutatafu",
-                "date": "2026-10-02T14:30:54-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "12035699504",
-                "title": "無駄がないのに地味ではなくスタイリッシュ",
-                "content": "めちゃくちゃ使いやすいです。\nどのアプリよりシンプルで、綺麗で気に入りました。ダークモードにするとタスク追加する際のテキストが真っ白になる不具合があります。直していただけるとありがたいです。",
-                "rating": 5,
-                "author": "ntm1103",
-                "date": "2024-12-07T04:03:19-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "9506642825",
-                "title": "シンプルでいいアプリ",
-                "content": "シンプルで、アニメーションがすごく凝っていて面白いです。ただ、タスクが追加されないままリストの画面に行ってしまったりするなど、細かいバグが多いような気がします。改善よろしくお願いします。",
-                "rating": 4,
-                "author": "アプリが好きな人-1234",
-                "date": "2023-01-14T06:56:39-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "9082575133",
-                "title": "良い",
-                "content": "できなかったらできなかったで今日やることだけこなせてとても使いやすい\nたまに　… と書いたものが表示されなくなるので直してほしいです",
-                "rating": 5,
-                "author": "am0907",
-                "date": "2022-09-13T19:43:46-07:00",
-                "territory": "JP"
-            }
-        ],
-        "downloads": 1605,
-        "genre": "Lifestyle",
-        "releaseDate": "2021-07-07T07:00:00Z",
-        "version": "1.1.0",
-        "currentVersionReleaseDate": "2026-09-24T05:50:58Z",
-        "countries": {
-            "JP": 1456,
-            "US": 41,
-            "CN": 17,
-            "KR": 13,
-            "CA": 13,
-            "TW": 10,
-            "GB": 5,
-            "ID": 5,
-            "HK": 5,
-            "TH": 4,
-            "SG": 3,
-            "AU": 3,
-            "IT": 3,
-            "DE": 3,
-            "IN": 3,
-            "ES": 3,
-            "SA": 2,
-            "VN": 2,
-            "TR": 2,
-            "RU": 2,
-            "SR": 1,
-            "KE": 1,
-            "BR": 1,
-            "MY": 1,
-            "AT": 1,
-            "PL": 1,
-            "DK": 1,
-            "LU": 1,
-            "RO": 1,
-            "VG": 1
         }
     },
     {
@@ -3265,7 +3265,7 @@
         ],
         "rating": 4,
         "ratingCount": 2,
-        "downloads": 1288,
+        "downloads": 1290,
         "genre": "Lifestyle",
         "releaseDate": "2020-08-16T07:00:00Z",
         "version": "2.0.0",
@@ -3291,7 +3291,7 @@
             }
         ],
         "countries": {
-            "JP": 912,
+            "JP": 914,
             "US": 92,
             "CN": 51,
             "DE": 33,
@@ -3347,7 +3347,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/91/20/069120f1-fd67-9103-d707-29ad230a95dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 2,
-        "downloads": 1127,
+        "downloads": 1129,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/4e/15/5e4e152f-1377-dd23-caf7-10c7963587eb/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE.jpg/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/67/93/c667933a-41c6-aaa8-4f68-2a92392a01f3/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE_2.jpg/320x480bb.jpg",
@@ -3362,7 +3362,7 @@
         "version": "1.2.0",
         "currentVersionReleaseDate": "2026-10-19T22:05:51Z",
         "countries": {
-            "JP": 1097,
+            "JP": 1099,
             "US": 16,
             "KR": 4,
             "CN": 2,
@@ -3387,13 +3387,13 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 982,
+        "downloads": 983,
         "genre": "Games",
         "releaseDate": "2021-06-06T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-06-06T16:23:56Z",
         "countries": {
-            "JP": 779,
+            "JP": 780,
             "US": 41,
             "VN": 32,
             "CN": 23,
@@ -3569,6 +3569,72 @@
         }
     },
     {
+        "name": "Orlo - 写真とカレンダーで続く日記 -",
+        "appStoreLink": "https://apps.apple.com/jp/app/id6777622172",
+        "description": "Orloは、その日撮った写真をカレンダーにまとめていく日記アプリです。「今日何があったか」を写真とちょっとしたメモで残せます。\n毎日開きたくなるような、心地よい操作感にこだわって作りました。\n\n■ アプリを開いてすぐ撮影\nカメラがアプリに入っているため、別のカメラアプリを開く必要がありません。\nフィルター機能もついているので、撮った写真をそのまま日記にできます。\n\n■ 触っていて気持ちいいアニメーション\n毎日使うアプリだからこそ、操作の心地よさにこだわっています。\nカレンダーや一覧の写真をタップすると、途切れることなく滑らかに拡大します。\n写真を見終わったら、画面を下へスワイプ（指で払う操作）するだけでスッと元の画面に戻れます。\nカレンダーの月切り替えも、指の動きに合わせてスムーズに動きます。\n\n■ カレンダーで振り返る\n保存した日記はカレンダーやタイムライン形式で整理されます。先月や去年の今日、何をしていたかをさっと見返せます。\n\n■ 見た目を自分好みに\nアプリの背景色（テーマ）や文字のフォントを自由に変更できます。自分の読みやすい、好きなデザインで使えます。",
+        "features": [],
+        "images": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/08/ef/ba08eff3-2283-d511-ff01-e8fc21764d9d/ScreenShot1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/3d/59/133d5984-d78b-3925-4cb7-b924d602c6ba/ScreenShot2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3d/6c/f23d6cc8-d08f-78dc-9738-67bf842b595d/ScreenShot3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/b0/08/88b008e1-dffb-e85c-2ffb-27b8dfaed32e/ScreenShot4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/67/00/4467006d-79db-c449-07e5-2c630f393544/ScreenShot5.png/320x480bb.jpg"
+        ],
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/87/8a/e7878ae5-e099-d9a2-219f-1fb8989f789e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+        "rating": 4.25,
+        "ratingCount": 4,
+        "downloads": 680,
+        "genre": "Lifestyle",
+        "releaseDate": "2026-06-08T07:00:00Z",
+        "version": "1.2.0",
+        "currentVersionReleaseDate": "2026-09-16T15:41:03Z",
+        "reviews": [
+            {
+                "id": "00000193-fa4e-9c03-6bf2-967200000000",
+                "title": "とてもすきです",
+                "content": "落ち着いたデザインや雰囲気が素敵で、過去のお写真を取り込めるのも個人的には嬉しいです。\n撮った時間や日付の順番で写真が並ぶところが好き。\n\n可能なら、まとめて何枚も過去のお写真を投稿出来たらうれしいです。\nこれからも応援しています！",
+                "rating": 5,
+                "author": "はみmi",
+                "date": "2026-10-21T22:21:12-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000193-fa4e-9c03-6322-1f3a00000000",
+                "title": "写真のフィルターがとても良い",
+                "content": "落ち着いた雰囲気のフィルターでいい写真が撮れます。でも流石にアプリ内のカメラだけじゃなく、端末内の写真も使えるようにはしてほしいかなと思います。",
+                "rating": 3,
+                "author": "tnnnnemjgd",
+                "date": "2026-09-14T01:07:51-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000193-fa4e-9c03-613b-03d700000000",
+                "title": "めちゃくちゃいい",
+                "content": "シンプルで使いやすい！\n複雑な操作がいらないから続けられるし、可愛い。ただ、写真撮ったらそのまま日記を書けるようにして欲しいのと、アプリ開いたらデフォルトでカレンダー表示にできるように設定させて欲しいです。",
+                "rating": 5,
+                "author": "pid//",
+                "date": "2026-09-05T21:20:06-07:00",
+                "territory": "JP"
+            }
+        ],
+        "countries": {
+            "JP": 629,
+            "CN": 15,
+            "TW": 7,
+            "US": 6,
+            "KR": 5,
+            "RU": 4,
+            "MY": 3,
+            "VN": 3,
+            "HK": 2,
+            "CA": 2,
+            "GT": 1,
+            "SA": 1,
+            "NZ": 1,
+            "TR": 1
+        }
+    },
+    {
         "name": "漢字クイズ 〜野菜〜",
         "description": "野菜の漢字クイズアプリです！\n2つのモードで高得点を目指しましょう！\n\n■かんたん操作\n4つの選択肢から正しい読み or 書きを選択",
         "features": [],
@@ -3623,72 +3689,6 @@
             "RU": 1,
             "MO": 1,
             "KH": 1
-        }
-    },
-    {
-        "name": "Orlo - 写真とカレンダーで続く日記 -",
-        "appStoreLink": "https://apps.apple.com/jp/app/id6777622172",
-        "description": "Orloは、その日撮った写真をカレンダーにまとめていく日記アプリです。「今日何があったか」を写真とちょっとしたメモで残せます。\n毎日開きたくなるような、心地よい操作感にこだわって作りました。\n\n■ アプリを開いてすぐ撮影\nカメラがアプリに入っているため、別のカメラアプリを開く必要がありません。\nフィルター機能もついているので、撮った写真をそのまま日記にできます。\n\n■ 触っていて気持ちいいアニメーション\n毎日使うアプリだからこそ、操作の心地よさにこだわっています。\nカレンダーや一覧の写真をタップすると、途切れることなく滑らかに拡大します。\n写真を見終わったら、画面を下へスワイプ（指で払う操作）するだけでスッと元の画面に戻れます。\nカレンダーの月切り替えも、指の動きに合わせてスムーズに動きます。\n\n■ カレンダーで振り返る\n保存した日記はカレンダーやタイムライン形式で整理されます。先月や去年の今日、何をしていたかをさっと見返せます。\n\n■ 見た目を自分好みに\nアプリの背景色（テーマ）や文字のフォントを自由に変更できます。自分の読みやすい、好きなデザインで使えます。",
-        "features": [],
-        "images": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/08/ef/ba08eff3-2283-d511-ff01-e8fc21764d9d/ScreenShot1.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/3d/59/133d5984-d78b-3925-4cb7-b924d602c6ba/ScreenShot2.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/3d/6c/f23d6cc8-d08f-78dc-9738-67bf842b595d/ScreenShot3.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/b0/08/88b008e1-dffb-e85c-2ffb-27b8dfaed32e/ScreenShot4.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/67/00/4467006d-79db-c449-07e5-2c630f393544/ScreenShot5.png/320x480bb.jpg"
-        ],
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/87/8a/e7878ae5-e099-d9a2-219f-1fb8989f789e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-        "rating": 4.25,
-        "ratingCount": 4,
-        "downloads": 670,
-        "genre": "Lifestyle",
-        "releaseDate": "2026-06-08T07:00:00Z",
-        "version": "1.2.0",
-        "currentVersionReleaseDate": "2026-09-16T15:41:03Z",
-        "reviews": [
-            {
-                "id": "00000193-fa4e-9c03-6bf2-967200000000",
-                "title": "とてもすきです",
-                "content": "落ち着いたデザインや雰囲気が素敵で、過去のお写真を取り込めるのも個人的には嬉しいです。\n撮った時間や日付の順番で写真が並ぶところが好き。\n\n可能なら、まとめて何枚も過去のお写真を投稿出来たらうれしいです。\nこれからも応援しています！",
-                "rating": 5,
-                "author": "はみmi",
-                "date": "2026-10-21T22:21:12-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000193-fa4e-9c03-6322-1f3a00000000",
-                "title": "写真のフィルターがとても良い",
-                "content": "落ち着いた雰囲気のフィルターでいい写真が撮れます。でも流石にアプリ内のカメラだけじゃなく、端末内の写真も使えるようにはしてほしいかなと思います。",
-                "rating": 3,
-                "author": "tnnnnemjgd",
-                "date": "2026-09-14T01:07:51-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000193-fa4e-9c03-613b-03d700000000",
-                "title": "めちゃくちゃいい",
-                "content": "シンプルで使いやすい！\n複雑な操作がいらないから続けられるし、可愛い。ただ、写真撮ったらそのまま日記を書けるようにして欲しいのと、アプリ開いたらデフォルトでカレンダー表示にできるように設定させて欲しいです。",
-                "rating": 5,
-                "author": "pid//",
-                "date": "2026-09-05T21:20:06-07:00",
-                "territory": "JP"
-            }
-        ],
-        "countries": {
-            "JP": 619,
-            "CN": 15,
-            "TW": 7,
-            "US": 6,
-            "KR": 5,
-            "RU": 4,
-            "MY": 3,
-            "VN": 3,
-            "HK": 2,
-            "CA": 2,
-            "GT": 1,
-            "SA": 1,
-            "NZ": 1,
-            "TR": 1
         }
     },
     {
@@ -3774,13 +3774,13 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 597,
+        "downloads": 598,
         "genre": "Productivity",
         "releaseDate": "2021-06-01T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-06-01T16:43:14Z",
         "countries": {
-            "JP": 497,
+            "JP": 498,
             "US": 19,
             "CN": 15,
             "CA": 10,
@@ -3845,13 +3845,13 @@
         ],
         "rating": 5,
         "ratingCount": 3,
-        "downloads": 538,
+        "downloads": 539,
         "genre": "Utilities",
         "releaseDate": "2020-07-30T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2020-07-30T21:18:10Z",
         "countries": {
-            "JP": 391,
+            "JP": 392,
             "US": 56,
             "CN": 28,
             "TW": 25,
@@ -3890,7 +3890,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/81/50/d48150d0-8d6c-838b-6fcc-ee71c304a3c6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 4,
         "ratingCount": 6,
-        "downloads": 527,
+        "downloads": 528,
         "genre": "Graphics & Design",
         "releaseDate": "2026-07-19T07:00:00Z",
         "version": "1.0.2",
@@ -3907,7 +3907,7 @@
             }
         ],
         "countries": {
-            "JP": 496,
+            "JP": 497,
             "US": 8,
             "KR": 5,
             "TW": 5,
@@ -3935,19 +3935,19 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/1b/2c/6e1b2cb7-7c4f-8969-3bba-6785e7d7cd9e/AppIcon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/512x512bb.jpg",
         "rating": 3.4,
         "ratingCount": 5,
-        "downloads": 508,
+        "downloads": 511,
         "genre": "Photo & Video",
         "releaseDate": "2026-04-22T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2026-04-22T23:46:24Z",
         "countries": {
             "JP": 305,
-            "CN": 40,
+            "CN": 42,
             "US": 38,
             "IN": 12,
+            "KR": 9,
             "TH": 9,
             "MX": 8,
-            "KR": 8,
             "FR": 7,
             "RU": 6,
             "HK": 5,
@@ -4047,7 +4047,7 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 332,
+        "downloads": 333,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/fc/3f/8dfc3f97-aba2-b73b-2949-e0fa99160f21/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/52/03/0f5203ab-0547-50fb-43e5-711e3452d1ed/iPhone3.png/320x480bb.jpg",
@@ -4058,7 +4058,7 @@
         "version": "1.0.1",
         "currentVersionReleaseDate": "2026-09-18T12:33:57Z",
         "countries": {
-            "JP": 235,
+            "JP": 236,
             "US": 19,
             "CN": 8,
             "CA": 6,
@@ -4159,7 +4159,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/00/f4/1600f4c9-2679-fa40-53ca-b5bfdcdbe720/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 3,
-        "downloads": 211,
+        "downloads": 212,
         "genre": "Navigation",
         "releaseDate": "2026-05-05T07:00:00Z",
         "version": "1.0.0",
@@ -4176,7 +4176,7 @@
             }
         ],
         "countries": {
-            "JP": 189,
+            "JP": 190,
             "US": 5,
             "CN": 3,
             "TR": 2,
@@ -4411,13 +4411,13 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/29/78/b92978b3-f54f-9319-3a5a-d5d802a78e7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "rating": 0,
         "ratingCount": 0,
-        "downloads": 42,
+        "downloads": 45,
         "genre": "Games",
         "releaseDate": "2026-11-06T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2026-11-06T19:16:13Z",
         "countries": {
-            "CN": 27,
+            "CN": 30,
             "JP": 11,
             "ID": 1,
             "MN": 1,
