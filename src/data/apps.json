@@ -11,7 +11,7 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a4/4d/a3a44d1e-f7a5-c449-0558-8e8f3ee7998d/310b69b3-fee3-459d-b58e-f1e26c2b3009_ja2-3.png/406x228bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e5/70/24e570ef-2533-2512-fd0e-d86b6666cbd8/cfe0afab-a81e-4689-8991-7501e2511f55_ja2-4.png/406x228bb.png"
         ],
-        "rating": 4.55487,
+        "rating": 4.55575,
         "ratingCount": 1130,
         "reviews": [
             {
@@ -972,8 +972,8 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/28/7b/fe/287bfe7c-5be3-b94d-6f72-73fa098567ff/cbe4d277-dfad-4160-b9eb-28693bfa4d79_rect55sc3.png/392x696bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/00/60/6f/00606f8e-7972-3979-861f-17df5e8e54b0/bb4a104a-b2c9-4f1e-bb8b-e64092ddbcbd_rect55sc4.png/392x696bb.png"
         ],
-        "rating": 4.57877,
-        "ratingCount": 914,
+        "rating": 4.57924,
+        "ratingCount": 915,
         "reviews": [
             {
                 "id": "0000005b-1c64-0703-6dc5-485500000000",
@@ -2525,14 +2525,23 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/82/95/2c82956e-0806-03a5-d976-5bb23a16d2eb/iPhone3.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/0d/e1020dfc-41c6-2320-62a9-bace1c9e824b/iPhone4.png/320x480bb.jpg"
         ],
-        "rating": 4.48214,
-        "ratingCount": 56,
+        "rating": 4.43333,
+        "ratingCount": 60,
         "downloads": 3113,
         "genre": "Photo & Video",
         "releaseDate": "2025-11-11T08:00:00Z",
         "version": "1.2.3",
         "currentVersionReleaseDate": "2026-11-24T15:04:33Z",
         "reviews": [
+            {
+                "id": "00000192-a226-e603-76fe-e4c900000000",
+                "title": "お願い",
+                "content": "シンプルで使いやすい！ だけど、一つだけお願い！！共有できるようにして欲しい！！！",
+                "rating": 5,
+                "author": "mi0044",
+                "date": "2026-12-06T16:58:17-08:00",
+                "territory": "JP"
+            },
             {
                 "id": "00000192-a226-e603-7657-68a600000000",
                 "title": "できれば、良いかも",
@@ -3601,8 +3610,8 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/67/00/4467006d-79db-c449-07e5-2c630f393544/ScreenShot5.png/320x480bb.jpg"
         ],
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/87/8a/e7878ae5-e099-d9a2-219f-1fb8989f789e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-        "rating": 4.25,
-        "ratingCount": 4,
+        "rating": 4.4,
+        "ratingCount": 5,
         "downloads": 725,
         "genre": "Lifestyle",
         "releaseDate": "2026-06-08T07:00:00Z",
