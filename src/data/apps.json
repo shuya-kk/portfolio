@@ -798,34 +798,34 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 369864,
+        "downloads": 369934,
         "genre": "Photo & Video",
         "releaseDate": "2022-01-23T08:00:00Z",
         "version": "6.2.0",
         "currentVersionReleaseDate": "2026-11-28T17:18:04Z",
         "countries": {
-            "JP": 319992,
-            "US": 19113,
+            "JP": 320036,
+            "US": 19121,
             "GB": 3472,
-            "KR": 3133,
-            "CA": 2395,
-            "CN": 2021,
-            "AU": 1894,
-            "IN": 1555,
-            "BR": 1355,
-            "PH": 1340,
+            "KR": 3134,
+            "CA": 2396,
+            "CN": 2025,
+            "AU": 1896,
+            "IN": 1558,
+            "BR": 1356,
+            "PH": 1341,
             "MX": 1015,
             "RU": 946,
-            "SA": 934,
+            "SA": 935,
             "DE": 925,
-            "ID": 679,
-            "TW": 610,
+            "ID": 680,
+            "TW": 611,
             "KZ": 418,
             "TR": 370,
             "MY": 366,
             "AE": 358,
             "TH": 325,
-            "VN": 319,
+            "VN": 320,
             "CL": 314,
             "HK": 250,
             "UA": 243,
@@ -848,7 +848,7 @@
             "NO": 99,
             "NP": 99,
             "KW": 97,
-            "MA": 88,
+            "MA": 89,
             "FR": 87,
             "AZ": 82,
             "DZ": 77,
@@ -1057,13 +1057,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 67472,
+        "downloads": 67490,
         "genre": "Graphics & Design",
         "releaseDate": "2020-08-21T07:00:00Z",
         "version": "2.1.0",
         "currentVersionReleaseDate": "2026-10-31T18:30:14Z",
         "countries": {
-            "JP": 66739,
+            "JP": 66757,
             "US": 209,
             "CN": 121,
             "KR": 49,
@@ -1535,13 +1535,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 16363,
+        "downloads": 16364,
         "genre": "Lifestyle",
         "releaseDate": "2020-08-17T07:00:00Z",
         "version": "4.0.2",
         "currentVersionReleaseDate": "2026-10-04T19:05:51Z",
         "countries": {
-            "JP": 15797,
+            "JP": 15798,
             "CN": 110,
             "KR": 99,
             "US": 88,
@@ -1604,7 +1604,7 @@
         ],
         "rating": 4.21127,
         "ratingCount": 71,
-        "downloads": 10782,
+        "downloads": 10783,
         "genre": "Graphics & Design",
         "releaseDate": "2020-12-13T08:00:00Z",
         "version": "1.5.0",
@@ -1621,7 +1621,7 @@
             }
         ],
         "countries": {
-            "JP": 9847,
+            "JP": 9848,
             "US": 243,
             "CN": 113,
             "TW": 61,
@@ -1720,13 +1720,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 9477,
+        "downloads": 9479,
         "genre": "Graphics & Design",
         "releaseDate": "2021-03-13T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-03-13T23:40:00Z",
         "countries": {
-            "JP": 9036,
+            "JP": 9038,
             "US": 68,
             "CN": 51,
             "GB": 38,
@@ -1798,13 +1798,13 @@
         ],
         "rating": 4.19231,
         "ratingCount": 26,
-        "downloads": 7477,
+        "downloads": 7481,
         "genre": "Productivity",
         "releaseDate": "2021-05-02T07:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2026-09-17T14:43:59Z",
         "countries": {
-            "JP": 7346,
+            "JP": 7350,
             "US": 51,
             "CN": 16,
             "CA": 9,
@@ -1984,13 +1984,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 6024,
+        "downloads": 6025,
         "genre": "Graphics & Design",
         "releaseDate": "2021-01-12T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-01-12T18:08:44Z",
         "countries": {
-            "JP": 5903,
+            "JP": 5904,
             "US": 32,
             "CN": 28,
             "MN": 7,
@@ -2062,13 +2062,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 5502,
+        "downloads": 5504,
         "genre": "Graphics & Design",
         "releaseDate": "2022-02-17T08:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2022-06-29T17:15:12Z",
         "countries": {
-            "JP": 5029,
+            "JP": 5031,
             "US": 96,
             "CN": 83,
             "TW": 58,
@@ -2119,7 +2119,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/54/43/f3544342-a119-f951-4f9d-fb496ece7700/AppIcon1-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
         "rating": 4.21211,
         "ratingCount": 33,
-        "downloads": 5448,
+        "downloads": 5458,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/35/62/5c356208-8a54-a966-5e3d-e470d30dc3bf/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/54/e0/4354e002-ac01-d29d-e767-56ee81439e5d/iPhone2.png/320x480bb.jpg",
@@ -2144,7 +2144,7 @@
             }
         ],
         "countries": {
-            "JP": 5250,
+            "JP": 5260,
             "US": 43,
             "DE": 24,
             "CN": 10,
@@ -2204,7 +2204,7 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 3485,
+        "downloads": 3489,
         "genre": "Graphics & Design",
         "releaseDate": "2022-09-17T07:00:00Z",
         "version": "1.0.0",
@@ -2214,8 +2214,8 @@
             "KZ": 828,
             "JP": 303,
             "UZ": 136,
-            "TH": 119,
-            "KR": 97,
+            "TH": 120,
+            "KR": 99,
             "KG": 88,
             "BR": 80,
             "AM": 73,
@@ -2232,7 +2232,7 @@
             "SA": 24,
             "CD": 18,
             "SG": 16,
-            "RU": 14,
+            "RU": 15,
             "PH": 13,
             "BJ": 13,
             "IN": 12,
@@ -2307,6 +2307,165 @@
             "JM": 1,
             "MU": 1,
             "OM": 1
+        }
+    },
+    {
+        "name": "シンプルアルバム -写真・動画整理-",
+        "description": "シンプルアルバムは、iPhone内の写真や動画をかんたん＆快適に整理・管理できるアプリです。\nアルバムを作って写真や動画をまとめることができます。\nシンプルなデザインで、誰でもすぐに使えます。\n\n主な機能\n•写真・動画をまとめて表示・整理\n•写真・動画にメモやタグ付け\n•アルバムごとにロックや非表示\n•サムネイル表示で一目でわかる\n•スライドショー機能で思い出を再生\n•ダークモード対応で夜も見やすい\n\n余計な機能を省いた、軽くて使いやすいアルバムアプリです。\n日常の思い出整理にぜひご活用ください。",
+        "features": [],
+        "appStoreLink": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-%E5%86%99%E7%9C%9F-%E5%8B%95%E7%94%BB%E6%95%B4%E7%90%86/id6755067622",
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/a2/c2/eea2c2f6-802d-98a3-5ef0-30580f26a405/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "images": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/1e/92/701e9214-663b-4d45-4d56-103472ccd882/iPhone1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/4d/e0/2f4de071-2301-66b4-c610-c9d63c5d73d9/iPhone2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/82/95/2c82956e-0806-03a5-d976-5bb23a16d2eb/iPhone3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/0d/e1020dfc-41c6-2320-62a9-bace1c9e824b/iPhone4.png/320x480bb.jpg"
+        ],
+        "rating": 4.43333,
+        "ratingCount": 60,
+        "downloads": 3140,
+        "genre": "Photo & Video",
+        "releaseDate": "2025-11-11T08:00:00Z",
+        "version": "1.2.4",
+        "currentVersionReleaseDate": "2026-12-09T04:09:15Z",
+        "reviews": [
+            {
+                "id": "00000192-a226-e603-76fe-e4c900000000",
+                "title": "お願い",
+                "content": "シンプルで使いやすい！ だけど、一つだけお願い！！共有できるようにして欲しい！！！",
+                "rating": 5,
+                "author": "mi0044",
+                "date": "2026-12-06T16:58:17-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-7657-68a600000000",
+                "title": "できれば、良いかも",
+                "content": "画像を取り込む際、元データを削除できる選択式の機能があると便利だと思います。あわせて、すでに保存済みのデータと同一のものを検知して「保存済み」と表示されるようになると、重複を防いでメモリの節約にもつながりそうです。",
+                "rating": 5,
+                "author": "kizu_app26",
+                "date": "2026-12-04T04:08:37-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-764a-8c0f00000000",
+                "title": "ビクビク",
+                "content": "ほんとに無料、無制限なんでしょうか…？",
+                "rating": 5,
+                "author": "おきゃ～",
+                "date": "2026-12-03T22:38:14-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-734a-83a800000000",
+                "title": "良い",
+                "content": "シンプルで使いやすいです。\n余計などうでもいい機能が無いので良いですし広告がなくて嬉しい。",
+                "rating": 5,
+                "author": "ぴこピンク",
+                "date": "2026-11-21T20:09:41-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-71ae-005500000000",
+                "title": "すんごい良い！これからに期待！",
+                "content": "アプデの対応力が素晴らしいです。これから長く使っていきたいと思います。\nそこで、私からも要望が\n2つありまして·····\n①フォルダだけでなくトップ画面のアルバム自体も並びかえに対応して欲しい。\n②アルバムのサムネを横2列だけでなく、\n横3列～4列に対応して欲しい。\nこの2点です！これを対応してくださったら私の中ではパーフェクトです✨️\nぜひ、ご検討よろしくお願いします🙇‍♀️",
+                "rating": 5,
+                "author": "みー( ° ∀｡)",
+                "date": "2026-11-14T20:00:33-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-71a8-671a00000000",
+                "title": "便利なアルバム",
+                "content": "写真の整理が楽々❗️簡単にアルバムを作って保存が簡単に出来る。",
+                "rating": 4,
+                "author": "GOODSPEED~KSB40",
+                "date": "2026-11-14T17:46:21-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-7016-ddde00000000",
+                "title": "お願い",
+                "content": "フォルダの中にフォルダが作れるアルバムアプリを探していました。機能、操作性ともに満足です。\n\nただ一つ、フォルダ内のフォルダを並び替えられると嬉しいです。完全に私のミスですが、「その他」フォルダが真ん中に来てしまいどうも気持ち悪いです。もし可能であれば御検討よろしくお願いいたします。",
+                "rating": 5,
+                "author": "なぞの子",
+                "date": "2026-11-08T04:16:29-08:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-6975-960000000000",
+                "title": "めっちゃ使いやすいです！",
+                "content": "バグ報告した内容が全て修正されていました！\nいい点:\n広告がない\n課金がない\nUIの使いやすさがトップレベル\nバグや機能追加の対応が神\n情報収集がない\n悪い点:\n特になし",
+                "rating": 5,
+                "author": "あほくさああああ",
+                "date": "2026-10-11T08:18:50-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-680c-226a00000000",
+                "title": "とても使いやすい！",
+                "content": "現時点でもとても使いやすく非常に満足していますが、アルバムをフォルダにまとめたりできる機能があると利用の幅が広がるのでその機能も追加していただけると嬉しいです☺️",
+                "rating": 4,
+                "author": "玉ねぎの芯",
+                "date": "2026-10-05T06:02:57-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-6549-4dff00000000",
+                "title": "シンプルで良い",
+                "content": "動画は動画と分かるようにしてほしい\n\nサードパーティの対応\n\nアルバム作成時にスマホの中のアルバムや動画など選択できるようにしてほしい\n\nアルバム作成時に壁紙は後でも変更できるようにしてほしい\n\n壁紙は保存したアルバムの中から選ぶ選択肢もほしい",
+                "rating": 4,
+                "author": "雑談＠管理人",
+                "date": "2026-09-23T07:30:40-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-64c5-880000000000",
+                "title": "今後のバージョンアップにも期待",
+                "content": "使いやすいと思います。写真をアプリの外にエクスポートできる機能も欲しいです。\n\n追記。アップデートで機能を追加してくださり、ありがとうございます。安心して使えるようになりました。",
+                "rating": 5,
+                "author": "いつもありがとうx",
+                "date": "2026-09-21T02:38:49-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-5d1a-ef3500000000",
+                "title": "シンプル！",
+                "content": "いいと思います！\n写真の並び替えや\nフォルダ内で写真を分けれたら完璧でした。",
+                "rating": 4,
+                "author": "PotetoMan!",
+                "date": "2026-08-19T07:03:05-07:00",
+                "territory": "JP"
+            },
+            {
+                "id": "00000192-a226-e603-7344-19e100000000",
+                "title": "重宝しています！",
+                "content": "とても使いやすくて重宝しています！スライドショーにシャッフル再生機能があると、さらに楽しく見返せそうなのでぜひ検討お願いします。",
+                "rating": 5,
+                "author": "kizu_app26",
+                "date": "2026-11-21T17:32:08-08:00",
+                "territory": "JP"
+            }
+        ],
+        "countries": {
+            "JP": 3095,
+            "CN": 13,
+            "US": 11,
+            "GH": 3,
+            "NZ": 2,
+            "TR": 2,
+            "SA": 2,
+            "TW": 2,
+            "SG": 1,
+            "DK": 1,
+            "AU": 1,
+            "DZ": 1,
+            "GB": 1,
+            "HK": 1,
+            "ID": 1,
+            "PH": 1,
+            "NO": 1,
+            "KR": 1
         }
     },
     {
@@ -2487,14 +2646,14 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 3121,
+        "downloads": 3125,
         "genre": "Productivity",
         "releaseDate": "2024-04-14T07:00:00Z",
         "version": "1.2.2",
         "currentVersionReleaseDate": "2026-10-31T18:05:22Z",
         "countries": {
-            "JP": 2959,
-            "US": 58,
+            "JP": 2962,
+            "US": 59,
             "CN": 32,
             "KR": 17,
             "TW": 12,
@@ -2514,165 +2673,6 @@
         }
     },
     {
-        "name": "シンプルアルバム -写真・動画整理-",
-        "description": "シンプルアルバムは、iPhone内の写真や動画をかんたん＆快適に整理・管理できるアプリです。\nアルバムを作って写真や動画をまとめることができます。\nシンプルなデザインで、誰でもすぐに使えます。\n\n主な機能\n•写真・動画をまとめて表示・整理\n•写真・動画にメモやタグ付け\n•アルバムごとにロックや非表示\n•サムネイル表示で一目でわかる\n•スライドショー機能で思い出を再生\n•ダークモード対応で夜も見やすい\n\n余計な機能を省いた、軽くて使いやすいアルバムアプリです。\n日常の思い出整理にぜひご活用ください。",
-        "features": [],
-        "appStoreLink": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-%E5%86%99%E7%9C%9F-%E5%8B%95%E7%94%BB%E6%95%B4%E7%90%86/id6755067622",
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/12/f4/3212f4ec-7023-4262-3fe2-63ff6df6c354/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-        "images": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/1e/92/701e9214-663b-4d45-4d56-103472ccd882/iPhone1.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/4d/e0/2f4de071-2301-66b4-c610-c9d63c5d73d9/iPhone2.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/82/95/2c82956e-0806-03a5-d976-5bb23a16d2eb/iPhone3.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/0d/e1020dfc-41c6-2320-62a9-bace1c9e824b/iPhone4.png/320x480bb.jpg"
-        ],
-        "rating": 4.43333,
-        "ratingCount": 60,
-        "downloads": 3113,
-        "genre": "Photo & Video",
-        "releaseDate": "2025-11-11T08:00:00Z",
-        "version": "1.2.3",
-        "currentVersionReleaseDate": "2026-11-24T15:04:33Z",
-        "reviews": [
-            {
-                "id": "00000192-a226-e603-76fe-e4c900000000",
-                "title": "お願い",
-                "content": "シンプルで使いやすい！ だけど、一つだけお願い！！共有できるようにして欲しい！！！",
-                "rating": 5,
-                "author": "mi0044",
-                "date": "2026-12-06T16:58:17-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-7657-68a600000000",
-                "title": "できれば、良いかも",
-                "content": "画像を取り込む際、元データを削除できる選択式の機能があると便利だと思います。あわせて、すでに保存済みのデータと同一のものを検知して「保存済み」と表示されるようになると、重複を防いでメモリの節約にもつながりそうです。",
-                "rating": 5,
-                "author": "kizu_app26",
-                "date": "2026-12-04T04:08:37-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-764a-8c0f00000000",
-                "title": "ビクビク",
-                "content": "ほんとに無料、無制限なんでしょうか…？",
-                "rating": 5,
-                "author": "おきゃ～",
-                "date": "2026-12-03T22:38:14-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-734a-83a800000000",
-                "title": "良い",
-                "content": "シンプルで使いやすいです。\n余計などうでもいい機能が無いので良いですし広告がなくて嬉しい。",
-                "rating": 5,
-                "author": "ぴこピンク",
-                "date": "2026-11-21T20:09:41-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-71ae-005500000000",
-                "title": "すんごい良い！これからに期待！",
-                "content": "アプデの対応力が素晴らしいです。これから長く使っていきたいと思います。\nそこで、私からも要望が\n2つありまして·····\n①フォルダだけでなくトップ画面のアルバム自体も並びかえに対応して欲しい。\n②アルバムのサムネを横2列だけでなく、\n横3列～4列に対応して欲しい。\nこの2点です！これを対応してくださったら私の中ではパーフェクトです✨️\nぜひ、ご検討よろしくお願いします🙇‍♀️",
-                "rating": 5,
-                "author": "みー( ° ∀｡)",
-                "date": "2026-11-14T20:00:33-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-71a8-671a00000000",
-                "title": "便利なアルバム",
-                "content": "写真の整理が楽々❗️簡単にアルバムを作って保存が簡単に出来る。",
-                "rating": 4,
-                "author": "GOODSPEED~KSB40",
-                "date": "2026-11-14T17:46:21-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-7016-ddde00000000",
-                "title": "お願い",
-                "content": "フォルダの中にフォルダが作れるアルバムアプリを探していました。機能、操作性ともに満足です。\n\nただ一つ、フォルダ内のフォルダを並び替えられると嬉しいです。完全に私のミスですが、「その他」フォルダが真ん中に来てしまいどうも気持ち悪いです。もし可能であれば御検討よろしくお願いいたします。",
-                "rating": 5,
-                "author": "なぞの子",
-                "date": "2026-11-08T04:16:29-08:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-6975-960000000000",
-                "title": "めっちゃ使いやすいです！",
-                "content": "バグ報告した内容が全て修正されていました！\nいい点:\n広告がない\n課金がない\nUIの使いやすさがトップレベル\nバグや機能追加の対応が神\n情報収集がない\n悪い点:\n特になし",
-                "rating": 5,
-                "author": "あほくさああああ",
-                "date": "2026-10-11T08:18:50-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-680c-226a00000000",
-                "title": "とても使いやすい！",
-                "content": "現時点でもとても使いやすく非常に満足していますが、アルバムをフォルダにまとめたりできる機能があると利用の幅が広がるのでその機能も追加していただけると嬉しいです☺️",
-                "rating": 4,
-                "author": "玉ねぎの芯",
-                "date": "2026-10-05T06:02:57-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-6549-4dff00000000",
-                "title": "シンプルで良い",
-                "content": "動画は動画と分かるようにしてほしい\n\nサードパーティの対応\n\nアルバム作成時にスマホの中のアルバムや動画など選択できるようにしてほしい\n\nアルバム作成時に壁紙は後でも変更できるようにしてほしい\n\n壁紙は保存したアルバムの中から選ぶ選択肢もほしい",
-                "rating": 4,
-                "author": "雑談＠管理人",
-                "date": "2026-09-23T07:30:40-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-64c5-880000000000",
-                "title": "今後のバージョンアップにも期待",
-                "content": "使いやすいと思います。写真をアプリの外にエクスポートできる機能も欲しいです。\n\n追記。アップデートで機能を追加してくださり、ありがとうございます。安心して使えるようになりました。",
-                "rating": 5,
-                "author": "いつもありがとうx",
-                "date": "2026-09-21T02:38:49-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-5d1a-ef3500000000",
-                "title": "シンプル！",
-                "content": "いいと思います！\n写真の並び替えや\nフォルダ内で写真を分けれたら完璧でした。",
-                "rating": 4,
-                "author": "PotetoMan!",
-                "date": "2026-08-19T07:03:05-07:00",
-                "territory": "JP"
-            },
-            {
-                "id": "00000192-a226-e603-7344-19e100000000",
-                "title": "重宝しています！",
-                "content": "とても使いやすくて重宝しています！スライドショーにシャッフル再生機能があると、さらに楽しく見返せそうなのでぜひ検討お願いします。",
-                "rating": 5,
-                "author": "kizu_app26",
-                "date": "2026-11-21T17:32:08-08:00",
-                "territory": "JP"
-            }
-        ],
-        "countries": {
-            "JP": 3068,
-            "CN": 13,
-            "US": 11,
-            "GH": 3,
-            "NZ": 2,
-            "TR": 2,
-            "SA": 2,
-            "TW": 2,
-            "SG": 1,
-            "DK": 1,
-            "AU": 1,
-            "DZ": 1,
-            "GB": 1,
-            "HK": 1,
-            "ID": 1,
-            "PH": 1,
-            "NO": 1,
-            "KR": 1
-        }
-    },
-    {
         "name": "シンプルメモウィジェット",
         "description": "ホーム画面にウィジェットとしてメモを置けるアプリです！\nシンプルな作りになっているのでとても簡単にお使いいただけます。\n\nメモを書く時は、文字の大きさと色、背景の色を変更することができます！\n色の変更はカラーピッカーから選べるので自分好みの色をお使いいただけます！\nウィジェットも同じ色で表示することができます！\n\nアプリ内の設定メニューから簡単な使い方なども確認いただけます。",
         "features": [],
@@ -2686,7 +2686,7 @@
         ],
         "rating": 3.71429,
         "ratingCount": 7,
-        "downloads": 2565,
+        "downloads": 2566,
         "genre": "Productivity",
         "releaseDate": "2020-10-08T07:00:00Z",
         "version": "1.0.0",
@@ -2703,7 +2703,7 @@
             }
         ],
         "countries": {
-            "JP": 2242,
+            "JP": 2243,
             "US": 103,
             "CN": 25,
             "TW": 22,
@@ -2919,7 +2919,7 @@
         ],
         "rating": 3.5,
         "ratingCount": 6,
-        "downloads": 1694,
+        "downloads": 1695,
         "genre": "Photo & Video",
         "releaseDate": "2020-10-13T07:00:00Z",
         "version": "1.0.0",
@@ -2936,7 +2936,7 @@
             }
         ],
         "countries": {
-            "JP": 1404,
+            "JP": 1405,
             "US": 94,
             "CN": 34,
             "TW": 24,
@@ -3098,7 +3098,7 @@
         ],
         "rating": 2.8,
         "ratingCount": 5,
-        "downloads": 1608,
+        "downloads": 1609,
         "genre": "Productivity",
         "releaseDate": "2020-09-22T07:00:00Z",
         "version": "1.0.0",
@@ -3115,7 +3115,7 @@
             }
         ],
         "countries": {
-            "JP": 1355,
+            "JP": 1356,
             "CN": 49,
             "US": 38,
             "KR": 19,
@@ -3375,8 +3375,8 @@
         "appStoreLink": "https://apps.apple.com/jp/app/wishitem-%E3%81%BB%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA/id6751175434",
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/91/20/069120f1-fd67-9103-d707-29ad230a95dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 5,
-        "ratingCount": 2,
-        "downloads": 1141,
+        "ratingCount": 1,
+        "downloads": 1142,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/4e/15/5e4e152f-1377-dd23-caf7-10c7963587eb/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE.jpg/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/67/93/c667933a-41c6-aaa8-4f68-2a92392a01f3/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE_2.jpg/320x480bb.jpg",
@@ -3391,7 +3391,7 @@
         "version": "1.2.0",
         "currentVersionReleaseDate": "2026-10-19T22:05:51Z",
         "countries": {
-            "JP": 1111,
+            "JP": 1112,
             "US": 16,
             "KR": 4,
             "CN": 2,
@@ -3400,7 +3400,18 @@
             "RU": 2,
             "DZ": 1,
             "FR": 1
-        }
+        },
+        "reviews": [
+            {
+                "id": "00000192-66c3-0a03-7746-8ffe00000000",
+                "title": "シンプルで使いやすい",
+                "content": "余計な機能はなく、求めていたアプリそのものです。\n\n本当にありがとうございます。\n\nただ、ひとつだけ改善していただきたい点があります。\n「購入日を選択してください」の画面で、購入日を選んでも、その購入日が購入カレンダーに反映されません。\nよろしくお願いいたします。",
+                "rating": 5,
+                "author": "ゆにのちゃん",
+                "date": "2026-12-07T21:10:49-08:00",
+                "territory": "JP"
+            }
+        ]
     },
     {
         "name": "漢字クイズ 〜魚〜",
@@ -3471,7 +3482,7 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 828,
+        "downloads": 829,
         "genre": "Games",
         "releaseDate": "2022-01-10T08:00:00Z",
         "version": "1.0.0",
@@ -3479,7 +3490,7 @@
         "countries": {
             "IS": 350,
             "JP": 283,
-            "US": 97,
+            "US": 98,
             "CN": 18,
             "AU": 15,
             "IN": 6,
@@ -3609,14 +3620,14 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/b0/08/88b008e1-dffb-e85c-2ffb-27b8dfaed32e/ScreenShot4.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/67/00/4467006d-79db-c449-07e5-2c630f393544/ScreenShot5.png/320x480bb.jpg"
         ],
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/87/8a/e7878ae5-e099-d9a2-219f-1fb8989f789e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/6c/6c/9e6c6c0d-0f65-1348-eae8-f3b511d76454/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 4.4,
         "ratingCount": 5,
-        "downloads": 725,
+        "downloads": 727,
         "genre": "Lifestyle",
         "releaseDate": "2026-06-08T07:00:00Z",
-        "version": "1.2.0",
-        "currentVersionReleaseDate": "2026-09-16T15:41:03Z",
+        "version": "1.3.0",
+        "currentVersionReleaseDate": "2026-12-09T01:32:32Z",
         "reviews": [
             {
                 "id": "00000193-fa4e-9c03-76d6-a16d00000000",
@@ -3656,7 +3667,7 @@
             }
         ],
         "countries": {
-            "JP": 674,
+            "JP": 676,
             "CN": 15,
             "TW": 7,
             "US": 6,
@@ -3812,13 +3823,13 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 612,
+        "downloads": 614,
         "genre": "Productivity",
         "releaseDate": "2021-06-01T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-06-01T16:43:14Z",
         "countries": {
-            "JP": 512,
+            "JP": 514,
             "US": 19,
             "CN": 15,
             "CA": 10,
@@ -3860,13 +3871,13 @@
         ],
         "rating": 5,
         "ratingCount": 3,
-        "downloads": 572,
+        "downloads": 573,
         "genre": "Food & Drink",
         "releaseDate": "2020-04-05T07:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2026-04-01T20:23:21Z",
         "countries": {
-            "JP": 572
+            "JP": 573
         }
     },
     {
@@ -4197,7 +4208,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/00/f4/1600f4c9-2679-fa40-53ca-b5bfdcdbe720/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 3,
-        "downloads": 213,
+        "downloads": 214,
         "genre": "Navigation",
         "releaseDate": "2026-05-05T07:00:00Z",
         "version": "1.0.0",
@@ -4214,7 +4225,7 @@
             }
         ],
         "countries": {
-            "JP": 191,
+            "JP": 192,
             "US": 5,
             "CN": 3,
             "TR": 2,
@@ -4242,7 +4253,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/e1/6c/d7e16cd5-da19-420e-8a3b-2a425611f5d7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 4,
         "ratingCount": 2,
-        "downloads": 208,
+        "downloads": 209,
         "genre": "Productivity",
         "releaseDate": "2026-05-12T07:00:00Z",
         "version": "1.0.2",
@@ -4259,7 +4270,7 @@
             }
         ],
         "countries": {
-            "JP": 184,
+            "JP": 185,
             "CN": 6,
             "US": 3,
             "CA": 3,
@@ -4388,14 +4399,14 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/29/78/b92978b3-f54f-9319-3a5a-d5d802a78e7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "rating": 0,
         "ratingCount": 0,
-        "downloads": 67,
+        "downloads": 74,
         "genre": "Games",
         "releaseDate": "2026-11-06T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2026-11-06T19:16:13Z",
         "countries": {
-            "CN": 44,
-            "JP": 19,
+            "CN": 49,
+            "JP": 21,
             "MN": 1,
             "FI": 1,
             "TW": 1,
@@ -4524,5 +4535,26 @@
             "KR": 1,
             "AT": 1
         }
+    },
+    {
+        "name": "Soranowa - 円窓の天気",
+        "appStoreLink": "https://apps.apple.com/jp/app/soranowa-%E5%86%86%E7%AA%93%E3%81%AE%E5%A4%A9%E6%B0%97/id6844066614",
+        "description": "■ 空を、ひとつの円窓から。\n\nSoranowa（ソラノワ）は、広告やニュースのノイズを取り除き、\n空の表情と気象のうつろいを静かに味わうためのミニマル天気アプリです。\n\n情報があふれる現代の天気アプリとは異なり、\n画面中央の「円窓」に広がるリアルタイムの空と、その周囲を巡る時計ベゼルだけで、\nいまの空とこれからの変化を直感的に感じ取ることができます。\n\n\nSoranowa の主な特徴\n\n1. リアルタイムに息づく「円窓の空」\n快晴の青、夕暮れの茜、静かな曇天、雨粒の落ちる夜空、やわらかな雪や雷鳴まで。\n独自開発のリアルタイム描画により、時間帯（日の出・日中・夕暮れ・夜）と天候に合わせた空と星・月・雨雪をなめらかに描き出します。\n\n2. 時計リングをなぞって、空を早送り\n円窓の周囲にある時計リング（ベゼル）を指でなぞるだけで、1時間ごとの天気と空の色がリアルタイムに連動して変化します。\n「夕方には雨はやむか」「今夜の帰り道は何度か」を、文字を読む前に感覚で確かめられます。\n\n3. タップひとつで広がる「全画面モード」と観測データ\n円窓をタップすると空が全画面に広がり、必要な気象データだけがすっきりと表示されます。\n・気温\n・風速\n・湿度\n・気圧\n・UV指数 / 視程\n・日の出 / 日の入時刻 / 月齢\n\n4. スクロール不要で見渡せる「10日間予報」\n・10日間の天気を1画面にすっきり一覧表示\n・日本の土曜・日曜・祝日がひと目でわかるカレンダー配色\n・降水確率は0%から高確率まで数値と色調で視認しやすく表現\n\n5. 全画面・横画面・マルチデバイス最適化\niPhone の縦持ち・横持ちはもちろん、iPad の大画面横レイアウトにも対応。デスクの上の美しい置き時計・気象計としてもお使いいただけます。\n\n6. テーマと自由な単位設定\nアプリのテーマ設定に加え、気温・風速・12/24時間表示・触覚フィードバックを好みに合わせて調整できます。\n\n\n安心して使える設計\n\n・アカウント登録やログインは一切不要\n・広告・トラッキングなし\n・高精度な Apple Weather（WeatherKit）データを採用",
+        "features": [],
+        "images": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/90/89/6090892d-d691-a7bc-56f6-40a02adddb87/01_Main_Dusk.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/6d/30/fd6d30cc-cfd6-c956-fd16-4e716aea8e3c/02_Rotary_Clock.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/54/7e/9c547ef3-39ac-7e76-be39-4c7f5bbe784b/03_FullScreen_Rain.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/99/bb/5a99bb38-454f-3500-8606-15390abc1606/04_10Day_Horizon.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/8a/46/4a8a4693-7aa0-6ef8-926b-cc4adbd7073f/05_Light_Snow.png/320x480bb.jpg"
+        ],
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/0c/81/e20c81ab-5bff-2aa3-c4ec-eaee0667dd44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "rating": 0,
+        "ratingCount": 0,
+        "downloads": 0,
+        "genre": "Weather",
+        "releaseDate": "2026-12-07T08:00:00Z",
+        "version": "1.0.1",
+        "currentVersionReleaseDate": "2026-12-08T21:54:49Z"
     }
 ]
