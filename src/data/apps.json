@@ -798,28 +798,28 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 371440,
+        "downloads": 371532,
         "genre": "Photo & Video",
         "releaseDate": "2022-01-23T08:00:00Z",
         "version": "6.2.0",
         "currentVersionReleaseDate": "2026-11-28T17:18:04Z",
         "countries": {
-            "JP": 320829,
-            "US": 19342,
-            "GB": 3509,
-            "KR": 3188,
+            "JP": 320884,
+            "US": 19351,
+            "GB": 3512,
+            "KR": 3192,
             "CA": 2416,
-            "CN": 2054,
-            "AU": 1918,
-            "IN": 1605,
-            "BR": 1367,
+            "CN": 2055,
+            "AU": 1919,
+            "IN": 1611,
+            "BR": 1368,
             "PH": 1364,
             "MX": 1024,
             "RU": 963,
-            "SA": 946,
-            "DE": 944,
-            "ID": 685,
-            "TW": 615,
+            "SA": 948,
+            "DE": 946,
+            "ID": 686,
+            "TW": 618,
             "KZ": 427,
             "TR": 384,
             "MY": 368,
@@ -840,15 +840,15 @@
             "IL": 149,
             "CH": 142,
             "PE": 141,
-            "IT": 137,
+            "IT": 138,
             "MN": 124,
             "BY": 113,
-            "PL": 107,
+            "PL": 108,
             "GE": 102,
             "NP": 101,
             "NO": 100,
             "KW": 99,
-            "FR": 90,
+            "FR": 92,
             "MA": 90,
             "AZ": 85,
             "DZ": 79,
@@ -972,8 +972,8 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/28/7b/fe/287bfe7c-5be3-b94d-6f72-73fa098567ff/cbe4d277-dfad-4160-b9eb-28693bfa4d79_rect55sc3.png/392x696bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/00/60/6f/00606f8e-7972-3979-861f-17df5e8e54b0/bb4a104a-b2c9-4f1e-bb8b-e64092ddbcbd_rect55sc4.png/392x696bb.png"
         ],
-        "rating": 4.57924,
-        "ratingCount": 915,
+        "rating": 4.5797,
+        "ratingCount": 916,
         "reviews": [
             {
                 "id": "0000005b-1c64-0703-6dc5-485500000000",
@@ -1057,13 +1057,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 67866,
+        "downloads": 67891,
         "genre": "Graphics & Design",
         "releaseDate": "2020-08-21T07:00:00Z",
         "version": "2.1.0",
         "currentVersionReleaseDate": "2026-10-31T18:30:14Z",
         "countries": {
-            "JP": 67130,
+            "JP": 67155,
             "US": 209,
             "CN": 122,
             "KR": 50,
@@ -1535,13 +1535,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 16411,
+        "downloads": 16414,
         "genre": "Lifestyle",
         "releaseDate": "2020-08-17T07:00:00Z",
         "version": "4.0.2",
         "currentVersionReleaseDate": "2026-10-04T19:05:51Z",
         "countries": {
-            "JP": 15844,
+            "JP": 15847,
             "CN": 110,
             "KR": 100,
             "US": 88,
@@ -1604,7 +1604,7 @@
         ],
         "rating": 4.21127,
         "ratingCount": 71,
-        "downloads": 10799,
+        "downloads": 10801,
         "genre": "Graphics & Design",
         "releaseDate": "2020-12-13T08:00:00Z",
         "version": "1.5.0",
@@ -1621,8 +1621,8 @@
             }
         ],
         "countries": {
-            "JP": 9859,
-            "US": 245,
+            "JP": 9860,
+            "US": 246,
             "CN": 113,
             "KR": 61,
             "TW": 61,
@@ -1720,13 +1720,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 9493,
+        "downloads": 9494,
         "genre": "Graphics & Design",
         "releaseDate": "2021-03-13T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-03-13T23:40:00Z",
         "countries": {
-            "JP": 9052,
+            "JP": 9053,
             "US": 68,
             "CN": 51,
             "GB": 38,
@@ -1798,13 +1798,13 @@
         ],
         "rating": 4.19231,
         "ratingCount": 26,
-        "downloads": 7545,
+        "downloads": 7548,
         "genre": "Productivity",
         "releaseDate": "2021-05-02T07:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2026-09-17T14:43:59Z",
         "countries": {
-            "JP": 7413,
+            "JP": 7416,
             "US": 52,
             "CN": 16,
             "CA": 9,
@@ -1893,13 +1893,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 7417,
+        "downloads": 7418,
         "genre": "Utilities",
         "releaseDate": "2020-09-28T07:00:00Z",
         "version": "1.4.2",
         "currentVersionReleaseDate": "2021-05-12T16:46:24Z",
         "countries": {
-            "JP": 6557,
+            "JP": 6558,
             "US": 344,
             "CN": 88,
             "TW": 66,
@@ -1984,13 +1984,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 6045,
+        "downloads": 6048,
         "genre": "Graphics & Design",
         "releaseDate": "2021-01-12T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-01-12T18:08:44Z",
         "countries": {
-            "JP": 5924,
+            "JP": 5927,
             "US": 32,
             "CN": 28,
             "MN": 7,
@@ -2029,7 +2029,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/54/43/f3544342-a119-f951-4f9d-fb496ece7700/AppIcon1-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
         "rating": 4.16667,
         "ratingCount": 36,
-        "downloads": 5666,
+        "downloads": 5674,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/35/62/5c356208-8a54-a966-5e3d-e470d30dc3bf/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/54/e0/4354e002-ac01-d29d-e767-56ee81439e5d/iPhone2.png/320x480bb.jpg",
@@ -2054,7 +2054,7 @@
             }
         ],
         "countries": {
-            "JP": 5464,
+            "JP": 5472,
             "US": 43,
             "DE": 25,
             "CN": 10,
@@ -2142,13 +2142,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 5517,
+        "downloads": 5518,
         "genre": "Graphics & Design",
         "releaseDate": "2022-02-17T08:00:00Z",
         "version": "2.0.0",
         "currentVersionReleaseDate": "2022-06-29T17:15:12Z",
         "countries": {
-            "JP": 5042,
+            "JP": 5043,
             "US": 96,
             "CN": 83,
             "TW": 58,
@@ -2196,20 +2196,20 @@
         "description": "シンプルアルバムは、iPhone内の写真や動画をかんたん＆快適に整理・管理できるアプリです。\nアルバムを作って写真や動画をまとめることができます。\nシンプルなデザインで、誰でもすぐに使えます。\n\n主な機能\n•写真・動画をまとめて表示・整理\n•写真・動画にメモやタグ付け\n•アルバムごとにロックや非表示\n•サムネイル表示で一目でわかる\n•スライドショー機能で思い出を再生\n•ダークモード対応で夜も見やすい\n\n余計な機能を省いた、軽くて使いやすいアルバムアプリです。\n日常の思い出整理にぜひご活用ください。",
         "features": [],
         "appStoreLink": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-%E5%86%99%E7%9C%9F-%E5%8B%95%E7%94%BB%E6%95%B4%E7%90%86/id6755067622",
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/9a/ec/ba9aeca8-e935-94c2-ab66-13425b0df404/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/0a/ea/f20aeab9-d21f-b029-13e8-62231bc78fd0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/1e/92/701e9214-663b-4d45-4d56-103472ccd882/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/4d/e0/2f4de071-2301-66b4-c610-c9d63c5d73d9/iPhone2.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/82/95/2c82956e-0806-03a5-d976-5bb23a16d2eb/iPhone3.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/0d/e1020dfc-41c6-2320-62a9-bace1c9e824b/iPhone4.png/320x480bb.jpg"
         ],
-        "rating": 4.43529,
-        "ratingCount": 85,
-        "downloads": 3678,
+        "rating": 4.40698,
+        "ratingCount": 86,
+        "downloads": 3714,
         "genre": "Photo & Video",
         "releaseDate": "2025-11-11T08:00:00Z",
-        "version": "1.2.5",
-        "currentVersionReleaseDate": "2026-12-11T04:35:17Z",
+        "version": "1.2.6",
+        "currentVersionReleaseDate": "2026-12-28T18:28:39Z",
         "reviews": [
             {
                 "id": "00000192-a226-e603-79c9-077f00000000",
@@ -2339,7 +2339,7 @@
             }
         ],
         "countries": {
-            "JP": 3630,
+            "JP": 3666,
             "CN": 14,
             "US": 12,
             "GH": 3,
@@ -2372,14 +2372,14 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 3541,
+        "downloads": 3545,
         "genre": "Graphics & Design",
         "releaseDate": "2022-09-17T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2022-09-17T22:31:28Z",
         "countries": {
-            "US": 1050,
-            "KZ": 834,
+            "US": 1052,
+            "KZ": 836,
             "JP": 307,
             "UZ": 137,
             "TH": 123,
@@ -2655,13 +2655,13 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 3165,
+        "downloads": 3170,
         "genre": "Productivity",
         "releaseDate": "2024-04-14T07:00:00Z",
         "version": "1.2.2",
         "currentVersionReleaseDate": "2026-10-31T18:05:22Z",
         "countries": {
-            "JP": 2998,
+            "JP": 3003,
             "US": 59,
             "CN": 32,
             "KR": 20,
@@ -2767,7 +2767,7 @@
         ],
         "rating": 4.2,
         "ratingCount": 5,
-        "downloads": 2365,
+        "downloads": 2366,
         "genre": "Photo & Video",
         "releaseDate": "2021-10-07T07:00:00Z",
         "version": "1.0.0",
@@ -2784,7 +2784,7 @@
             }
         ],
         "countries": {
-            "JP": 1810,
+            "JP": 1811,
             "US": 81,
             "PH": 53,
             "CN": 44,
@@ -2857,7 +2857,7 @@
         ],
         "rating": 2.66667,
         "ratingCount": 3,
-        "downloads": 2273,
+        "downloads": 2274,
         "genre": "Utilities",
         "releaseDate": "2022-04-28T07:00:00Z",
         "version": "1.0.0",
@@ -2874,7 +2874,7 @@
             }
         ],
         "countries": {
-            "JP": 2030,
+            "JP": 2031,
             "CN": 106,
             "US": 27,
             "GB": 16,
@@ -2928,7 +2928,7 @@
         ],
         "rating": 3.5,
         "ratingCount": 6,
-        "downloads": 1717,
+        "downloads": 1718,
         "genre": "Photo & Video",
         "releaseDate": "2020-10-13T07:00:00Z",
         "version": "1.0.0",
@@ -2945,7 +2945,7 @@
             }
         ],
         "countries": {
-            "JP": 1427,
+            "JP": 1428,
             "US": 94,
             "CN": 34,
             "TW": 24,
@@ -3176,9 +3176,9 @@
         ],
         "rating": 3,
         "ratingCount": 5,
-        "downloads": 1453,
+        "downloads": 1454,
         "countries": {
-            "JP": 1349,
+            "JP": 1350,
             "US": 34,
             "KR": 10,
             "CN": 10,
@@ -3386,7 +3386,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/91/20/069120f1-fd67-9103-d707-29ad230a95dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 1164,
+        "downloads": 1168,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/4e/15/5e4e152f-1377-dd23-caf7-10c7963587eb/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE.jpg/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/67/93/c667933a-41c6-aaa8-4f68-2a92392a01f3/6.5__U26d4_Ufe0f_DO_NOT_CHNAGE_HERE_2.jpg/320x480bb.jpg",
@@ -3401,7 +3401,7 @@
         "version": "1.2.0",
         "currentVersionReleaseDate": "2026-10-19T22:05:51Z",
         "countries": {
-            "JP": 1133,
+            "JP": 1137,
             "US": 16,
             "KR": 4,
             "AU": 3,
@@ -3495,7 +3495,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/83/fd/9583fdb8-bf91-dfbb-b65c-e45f74f9d063/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 4.625,
         "ratingCount": 8,
-        "downloads": 860,
+        "downloads": 867,
         "genre": "Lifestyle",
         "releaseDate": "2026-06-08T07:00:00Z",
         "version": "1.3.1",
@@ -3548,7 +3548,7 @@
             }
         ],
         "countries": {
-            "JP": 807,
+            "JP": 813,
             "CN": 15,
             "TW": 7,
             "US": 7,
@@ -3562,7 +3562,8 @@
             "SA": 1,
             "NZ": 1,
             "TR": 1,
-            "PH": 1
+            "PH": 1,
+            "ES": 1
         }
     },
     {
@@ -3773,13 +3774,13 @@
         ],
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 643,
+        "downloads": 645,
         "genre": "Productivity",
         "releaseDate": "2021-06-01T07:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2021-06-01T16:43:14Z",
         "countries": {
-            "JP": 543,
+            "JP": 545,
             "US": 19,
             "CN": 15,
             "CA": 10,
@@ -3984,7 +3985,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/81/50/d48150d0-8d6c-838b-6fcc-ee71c304a3c6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 4.14286,
         "ratingCount": 7,
-        "downloads": 552,
+        "downloads": 553,
         "genre": "Graphics & Design",
         "releaseDate": "2026-07-19T07:00:00Z",
         "version": "1.0.2",
@@ -4010,7 +4011,7 @@
             }
         ],
         "countries": {
-            "JP": 520,
+            "JP": 521,
             "US": 8,
             "KR": 5,
             "TW": 5,
@@ -4089,7 +4090,7 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 378,
+        "downloads": 380,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/fc/3f/8dfc3f97-aba2-b73b-2949-e0fa99160f21/iPhone1.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/52/03/0f5203ab-0547-50fb-43e5-711e3452d1ed/iPhone3.png/320x480bb.jpg",
@@ -4100,7 +4101,7 @@
         "version": "1.0.1",
         "currentVersionReleaseDate": "2026-09-18T12:33:57Z",
         "countries": {
-            "JP": 271,
+            "JP": 273,
             "US": 19,
             "CN": 10,
             "CA": 6,
@@ -4194,7 +4195,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/d5/ca/78d5ca4c-4279-8e49-4f4c-111875b48165/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 1,
-        "downloads": 242,
+        "downloads": 243,
         "genre": "Health & Fitness",
         "releaseDate": "2026-02-02T08:00:00Z",
         "version": "1.1.0",
@@ -4212,7 +4213,7 @@
         ],
         "countries": {
             "JP": 202,
-            "CN": 12,
+            "CN": 13,
             "US": 9,
             "TW": 5,
             "CY": 4,
@@ -4238,7 +4239,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/00/f4/1600f4c9-2679-fa40-53ca-b5bfdcdbe720/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 3,
-        "downloads": 226,
+        "downloads": 227,
         "genre": "Navigation",
         "releaseDate": "2026-05-05T07:00:00Z",
         "version": "1.0.0",
@@ -4255,7 +4256,7 @@
             }
         ],
         "countries": {
-            "JP": 203,
+            "JP": 204,
             "US": 6,
             "CN": 3,
             "TR": 2,
@@ -4348,14 +4349,14 @@
                 "territory": "JP"
             }
         ],
-        "downloads": 156,
+        "downloads": 157,
         "genre": "Productivity",
         "releaseDate": "2026-04-07T07:00:00Z",
         "version": "1.2.0",
         "currentVersionReleaseDate": "2026-07-06T16:39:21Z",
         "countries": {
             "JP": 123,
-            "US": 9,
+            "US": 10,
             "TW": 7,
             "CN": 3,
             "AU": 2,
@@ -4385,14 +4386,14 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/29/78/b92978b3-f54f-9319-3a5a-d5d802a78e7c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "rating": 0,
         "ratingCount": 0,
-        "downloads": 145,
+        "downloads": 150,
         "genre": "Games",
         "releaseDate": "2026-11-06T08:00:00Z",
         "version": "1.0.0",
         "currentVersionReleaseDate": "2026-11-06T19:16:13Z",
         "countries": {
-            "CN": 103,
-            "JP": 30,
+            "CN": 107,
+            "JP": 31,
             "TW": 5,
             "HK": 4,
             "MN": 1,
@@ -4459,7 +4460,7 @@
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/ca/21/b8ca2134-d2c6-6ddd-f25e-67f41f9b8dc8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
         "rating": 0,
         "ratingCount": 0,
-        "downloads": 67,
+        "downloads": 68,
         "genre": "Photo & Video",
         "releaseDate": "2026-08-17T07:00:00Z",
         "version": "1.0.0",
@@ -4472,7 +4473,8 @@
             "AE": 1,
             "TH": 1,
             "GE": 1,
-            "CN": 1
+            "CN": 1,
+            "ES": 1
         }
     },
     {
