@@ -11,8 +11,8 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/a4/4d/a3a44d1e-f7a5-c449-0558-8e8f3ee7998d/310b69b3-fee3-459d-b58e-f1e26c2b3009_ja2-3.png/406x228bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e5/70/24e570ef-2533-2512-fd0e-d86b6666cbd8/cfe0afab-a81e-4689-8991-7501e2511f55_ja2-4.png/406x228bb.png"
         ],
-        "rating": 4.55556,
-        "ratingCount": 1143,
+        "rating": 4.55507,
+        "ratingCount": 1144,
         "reviews": [
             {
                 "id": "0000005f-c29d-6103-70c5-ac5a00000000",
@@ -2116,9 +2116,9 @@
         "description": "日常を“ミニチュアの世界”に変えるカメラアプリ\n\nMiniCameraは、ワンタップでミニチュア写真・動画（チルトシフト風）が撮れるカメラアプリです。\nリアルタイムでぼかし・彩度・明るさを調整しながら、まるで模型のような世界を切り取れます。\n\n 主な機能\n■ ミニチュア風のボケ加工（チルトシフト）\n被写体の中心だけをくっきり残し、上下をぼかすことで立体的でかわいい見た目に。\n\n■ リアルタイムプレビュー\n撮影前にフィルターがそのまま画面に反映されるから、感覚的に調整できます。\n\n■ ぼかし・彩度・明度の細かい調整が可能\n自分の好みのミニチュア表現を作れます。\n\n■ シンプルで使いやすい UI\n落ち着いた色味のデザインで、初心者でも迷わないレイアウト。\n\n■ アプリ内アルバム & シェア\n撮った写真はそのまま保存、SNSにもすぐ投稿できます。\n\nこんな人におすすめ\n•ミニチュア風の写真が好き\n•カフェ巡り、街並み、風景をおしゃれに撮りたい\n•道具なしで“ジオラマ感”ある写真を撮りたい\n•とにかくシンプルで軽いカメラが欲しい",
         "features": [],
         "appStoreLink": "https://apps.apple.com/jp/app/minicamera-%E3%83%9F%E3%83%8B%E3%83%81%E3%83%A5%E3%82%A2%E9%A2%A8%E3%82%AB%E3%83%A1%E3%83%A9/id6756365738",
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/54/43/f3544342-a119-f951-4f9d-fb496ece7700/AppIcon1-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-        "rating": 4.16667,
-        "ratingCount": 36,
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/9a/6d/a09a6de6-8302-cb82-354b-bbc09e21b131/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "rating": 4.18919,
+        "ratingCount": 37,
         "downloads": 5390,
         "images": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/35/62/5c356208-8a54-a966-5e3d-e470d30dc3bf/iPhone1.png/320x480bb.jpg",
@@ -2130,8 +2130,8 @@
         ],
         "genre": "Photo & Video",
         "releaseDate": "2025-12-17T08:00:00Z",
-        "version": "1.0.2",
-        "currentVersionReleaseDate": "2026-08-28T21:34:46Z",
+        "version": "1.1.0",
+        "currentVersionReleaseDate": "2027-01-02T02:45:47Z",
         "reviews": [
             {
                 "id": "00000192-b5f5-aa03-5e05-40ad00000000",
@@ -3389,7 +3389,7 @@
         "description": "WishItem は、ほしいものや気になるアイテムをまとめて管理できるシンプルなアプリです。  \n商品名・価格・画像・ブランド・説明・メモなどを登録して、グループごとに整理できます。  \n自分用のお買い物リストとして、またはプレゼントの管理にも役立ちます。  \n\n【主な機能】  \n- 欲しいものをグループ分けして管理  \n- 商品情報（名前・価格・画像・ブランド・説明・メモ）を登録  \n- 購入有無や購入日を記録  \n- お気に入り度（ほしい度）を設定して並び替え  \n- ショッピングサイトやアプリからも簡単に商品情報を登録\n- シンプルで落ち着いたデザイン、ダークモード対応  \n\n買いたいもの、気になるアイテムをすっきり整理して、  \n賢くお買い物を楽しみましょう。",
         "features": [],
         "appStoreLink": "https://apps.apple.com/jp/app/wishitem-%E3%81%BB%E3%81%97%E3%81%84%E3%82%82%E3%81%AE%E7%AE%A1%E7%90%86%E3%82%A2%E3%83%97%E3%83%AA/id6751175434",
-        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/91/20/069120f1-fd67-9103-d707-29ad230a95dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+        "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/e9/78/33e9782b-92e9-cf0e-2c0b-0b00d7594cf6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
         "rating": 5,
         "ratingCount": 1,
         "downloads": 1127,
@@ -3404,8 +3404,8 @@
         ],
         "genre": "Shopping",
         "releaseDate": "2025-09-07T07:00:00Z",
-        "version": "1.2.0",
-        "currentVersionReleaseDate": "2026-10-19T22:05:51Z",
+        "version": "1.3.0",
+        "currentVersionReleaseDate": "2027-01-01T18:00:05Z",
         "countries": {
             "JP": 1097,
             "US": 16,
@@ -3694,8 +3694,8 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/67/00/4467006d-79db-c449-07e5-2c630f393544/ScreenShot5.png/320x480bb.jpg"
         ],
         "iconPlaceholder": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/83/fd/9583fdb8-bf91-dfbb-b65c-e45f74f9d063/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-        "rating": 4.66667,
-        "ratingCount": 9,
+        "rating": 4.59999,
+        "ratingCount": 10,
         "downloads": 670,
         "genre": "Lifestyle",
         "releaseDate": "2026-06-08T07:00:00Z",
